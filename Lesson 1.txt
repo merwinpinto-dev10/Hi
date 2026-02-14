@@ -1,0 +1,35 @@
+# Variables : 4 types
+1) string [str]
+2) int
+3) float
+4) boolean True or False
+
+# Typecasting: Converting one datatype into another datatype
+ Example :
+ gpa = 3.45
+
+ roundoff = int(gpa)
+ print(f"roundoff") [3]
+
+ User Input : 
+ name = input("What is your name : ")
+
+ age = int(input("Enter your age: "))
+
+# Math FUNCTIONS:
+
+  import math
+
+   # math.pi
+   # math.e
+   # math.sqrt(num)
+   # math.ceil(num)/.floor(num)
+
+# if statements
+
+  if condi:
+    statements A
+  elif condi:
+    statements B
+  else:
+    statements C
